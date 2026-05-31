@@ -13,5 +13,12 @@ Then decided to work on this OS.
 * Desktop Environment: i3-wm
 * File System: btrfs (by default)
 ---
-this project is not made for money, nor you need to thank me for this (up to you) if you want to support, just use it
+i have the urge to say that most of this i3 pre-configuration is **vibe-coded;** **im not a idiot that tries to hide their own problems.**
+SOME things were made by me.
+
+**honesty is the best policy.**
+
+this project is not made for money, nor you need to thank me for this (up to you) if you want to support, just use it.
+
 Axylis OS (by bluekirby326)
+-------------------------------------
