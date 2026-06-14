@@ -1,0 +1,67 @@
+[colors]
+background = #1a1b26
+background-alt = #333246
+foreground= #a9b1d6
+primary = #7aa2f7
+alert = #f7768e
+
+[bar/main]
+width = 100%
+height = 24pt
+radius = 0
+
+background = ${colors.background}
+foreground = ${colors.foreground}
+
+line-size = 3pt
+
+padding-left = 0
+padding-right = 1
+
+module-margin = 1
+
+separator = |
+separator-foreground = ${colors.background-alt}
+
+font-0 = monospace;2
+
+modules-left = xworkspaces
+modules-right = date
+
+cursor-click = pointer
+cursor-scroll = ns-resize
+
+enable-ipc = true
+
+[module/xworkspaces]
+type = internal/xworkspaces
+
+label-active
+label-active-background = ${colors.background-alt}
+label-active-underline= %{colors.primary}
+label-active-padding = 1
+
+label-occupied = %name%
+label-occupied-padding = 1
+
+label-urgent = %name%
+label-urgent-background = ${colors.alert}
+label-urgent-padding = 1
+
+label-empty = %name%
+label-empty-foreground = ${colors.background-alt}
+label-empty-padding = 1
+
+[module/date]
+type = internal/date
+interval = 1
+
+date = %H:%M
+date-alt = %Y-%m-%d %H:%M:%S
+
+label = %date%
+label-foreground = ${colors.primary}
+
+[settings]
+screenchange-reload = true
+pseudo-transparency = true
