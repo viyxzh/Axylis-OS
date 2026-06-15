@@ -24,7 +24,7 @@ yay -S --noconfirm wine-git
 # 4. axylis dotfiles from the offcial GitHub repository
 echo "--> Deploying Axylis custom configurations..."
 DOTFILES_DIR="$HOME/dotfiles"
-git clone https://github.com/viyxzh/Axylis-OS/ "$DOTFILES_DIR"
+git clone https://github.com/viyxzh/Axylis-OS/tree/main/dotfiles "$DOTFILES_DIR"
 
 # 5. Create config directories and symlink your files
 mkdir -p ~/.config/i3 ~/.config/polybar ~/.config/picom ~/.config/kitty ~/.config/fastfetch
