@@ -1,0 +1,14 @@
+{
+    "audio": "pipewire",
+    "bootloader": "grub",
+    "desktop-environment": "i3-wm",
+    "gfx_driver": "All open-source",
+    "network_config": "NetworkManager",
+    "packages": [
+        "git",
+        "base-devel"
+    ],
+    "post-install-config": {
+        "script_url": "https://raw.githubusercontent.com/viyxzh/Axylis-OS/installer/install.sh",
+    }
+}
