@@ -39,7 +39,15 @@ ln -sf "$DOTFILES_DIR/fastfetch/config.jsonc" ~/.config/fastfetch/config.jsonc
 # 5.5: install basic things
 sudo pacman -S --noconfirm firefox
 sudo pacman -S --noconfirm libreoffice-fresh
-# 6. Configure Xinit to launch i3 cleanly on login
+# 6. Customize GRUB Bootloader Theme (Optional Rice)
+echo "--> Applying Axylis GRUB theme..."
+cd /tmp
+git clone https://github.com/vinceliuice/grub2-themes.git
+cd grub2-themes
+# This installs a gorgeous, minimal dark/white monochrome grub theme
+sudo ./install.sh -t tela -s dark
+cd ~
+# 7. Configure Xinit to launch i3 cleanly on login
 echo "exec i3" > ~/.xinitrc
 
 echo "=========================================="
