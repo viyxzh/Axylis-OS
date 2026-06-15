@@ -1,4 +1,5 @@
 <img width="1920" height="1080" alt="Axylis" src="https://github.com/user-attachments/assets/a64d4018-2f33-49a0-a8ab-f1a5ed39d249" />
+
 # Axylis OS
 ### This is free software, licensed in the GNU General Public License v3.0.
 Axylis OS, or Axylis Linux, is a fork of Arch Linux by me, that configures i3-wm with needed settings to look good, instead of Hyprland.
